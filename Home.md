@@ -15,10 +15,13 @@ The moment the user opens the app, they are greeted with a simple sign up page t
   - `isFavorite: Bool`
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+
 ## Controllers
-[What controllers will we need? What will they do?]
-​'UITabBarController
+[What controllers will we need? What will they do?
+​`UITabBarController` controls time and list views
+​`CheckListsTableViewController​` display all the user's lists
+​`ItemsListTableViewController​` display all the user's items on that list
+​`UIDatePicker​` Picks the time of notification
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
 ​
