@@ -18,19 +18,23 @@ The moment the user opens the app, they are greeted with a simple sign up page t
 
 ## Controllers
 [What controllers will we need? What will they do?
-​- `UITabBarController` controls time and list views
-  -​`CheckListsTableViewController​` display all the user's lists
-​  -`ItemsListTableViewController​` display all the user's items on that list
-​  -`UIDatePicker​` Picks the time of notification
+* `UITabBarController` controls time and list views
+* `CheckListsTableViewController​` display all the user's lists
+* `ItemsListTableViewController​` display all the user's items on that list
+* `UIDatePicker​` Picks the time of notification
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
-​
+* ​​`Firebase​`
+
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
+- Set up Storyboard
+  * Tab bar
+  * View Controllers
+- Implement `Checklist` Model
+- Implement `CheckListsTableViewController​`
+- Implement `ItemsListTableViewController​`
 - [...]
 ​
 ## Week 5 - Finish Features
